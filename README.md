@@ -1,17 +1,4 @@
-### Cześć, tu Szymon 👋
-
-Student **Informatyki Medycznej** na Akademii Górniczo-Hutniczej w Krakowie oraz członek koła naukowego **AI-MED-AGH**. Łączę programowanie niskopoziomowe i systemy wbudowane z analizą danych medycznych oraz uczeniem maszynowym.
-
----
-
-### 🔬 Obszary zainteresowań
-- **Machine Learning & Medical AI:** klasyfikacja danych biomedycznych, sieci neuronowe (CNN) i wyjaśnialna sztuczna inteligencja (Grad-CAM).
-- **Embedded Systems & IoT:** prototypowanie układów opartych o ESP32, sensory biomedyczne oraz integracja sprzętowo-programowa.
-- **Systems & Algorithms:** algorytmika i struktury danych w C/C++, programowanie systemowe w środowisku Linux, metody numeryczne.
-
----
-
-### 🛠️ Technologie i narzędzia
+### Technologie i narzędzia
 
 **Języki programowania:**
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
